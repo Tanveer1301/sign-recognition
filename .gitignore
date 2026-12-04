@@ -1,7 +1,6 @@
-# Data, caches, models, outputs (top-level only so src/data/ and app/results/ stay tracked)
+# Data, caches, models (top-level only so src/data/ stays tracked; results/ tracked for reports & plots)
 /data/
 /checkpoints/
-/results/
 *.npy
 *.npz
 *.pt

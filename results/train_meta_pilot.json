@@ -1,0 +1,41 @@
+[
+  {
+    "model": "mobilenetv2_gru",
+    "seed": 42,
+    "device": "mps",
+    "epochs_run": 2,
+    "best_val_top1": 0.16418,
+    "train_time_min": 2.012,
+    "sec_per_epoch": 60.36,
+    "params_M": 5.779,
+    "model_size_MB": 22.176,
+    "best_checkpoint": "/Users/veer/Desktop/Project Live/sign-recognition/checkpoints/pilot/mobilenetv2_gru_seed42/best.pt",
+    "history_path": "/Users/veer/Desktop/Project Live/sign-recognition/checkpoints/pilot/mobilenetv2_gru_seed42/history.json"
+  },
+  {
+    "model": "video3d",
+    "seed": 42,
+    "device": "mps",
+    "epochs_run": 2,
+    "best_val_top1": 0.16418,
+    "train_time_min": 9.147,
+    "sec_per_epoch": 274.412,
+    "params_M": 31.31,
+    "model_size_MB": 119.537,
+    "best_checkpoint": "/Users/veer/Desktop/Project Live/sign-recognition/checkpoints/pilot/video3d_seed42/best.pt",
+    "history_path": "/Users/veer/Desktop/Project Live/sign-recognition/checkpoints/pilot/video3d_seed42/history.json"
+  },
+  {
+    "model": "spoter",
+    "seed": 42,
+    "device": "mps",
+    "epochs_run": 2,
+    "best_val_top1": 0.13433,
+    "train_time_min": 0.142,
+    "sec_per_epoch": 4.274,
+    "params_M": 5.926,
+    "model_size_MB": 22.606,
+    "best_checkpoint": "/Users/veer/Desktop/Project Live/sign-recognition/checkpoints/pilot/spoter_seed42/best.pt",
+    "history_path": "/Users/veer/Desktop/Project Live/sign-recognition/checkpoints/pilot/spoter_seed42/history.json"
+  }
+]

@@ -1,0 +1,4 @@
+model,top1,top5,macro_f1,params_M,model_size_MB,latency_ms,train_time_min,sec_per_epoch,epochs_run,seed,device
+mobilenetv2_gru,0.1923,0.5,0.1386,5.779,22.176,23.11,2.012,60.36,2,42,mps
+video3d,0.1923,0.6538,0.1296,31.31,119.537,92.37,9.147,274.412,2,42,mps
+spoter,0.1154,0.4808,0.0215,5.926,22.606,2.91,0.142,4.274,2,42,mps

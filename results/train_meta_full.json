@@ -1,0 +1,41 @@
+[
+  {
+    "model": "spoter",
+    "seed": 42,
+    "device": "mps",
+    "epochs_run": 30,
+    "best_val_top1": 0.5816,
+    "train_time_min": 1.502,
+    "sec_per_epoch": 3.005,
+    "params_M": 5.935,
+    "model_size_MB": 22.64,
+    "best_checkpoint": "/Users/veer/Desktop/Project Live/sign-recognition/checkpoints/full/spoter_seed42/best.pt",
+    "history_path": "/Users/veer/Desktop/Project Live/sign-recognition/checkpoints/full/spoter_seed42/history.json"
+  },
+  {
+    "model": "spoter",
+    "seed": 43,
+    "device": "mps",
+    "epochs_run": 30,
+    "best_val_top1": 0.52819,
+    "train_time_min": 1.492,
+    "sec_per_epoch": 2.983,
+    "params_M": 5.935,
+    "model_size_MB": 22.64,
+    "best_checkpoint": "/Users/veer/Desktop/Project Live/sign-recognition/checkpoints/full/spoter_seed43/best.pt",
+    "history_path": "/Users/veer/Desktop/Project Live/sign-recognition/checkpoints/full/spoter_seed43/history.json"
+  },
+  {
+    "model": "spoter",
+    "seed": 44,
+    "device": "mps",
+    "epochs_run": 30,
+    "best_val_top1": 0.54599,
+    "train_time_min": 1.424,
+    "sec_per_epoch": 2.848,
+    "params_M": 5.935,
+    "model_size_MB": 22.64,
+    "best_checkpoint": "/Users/veer/Desktop/Project Live/sign-recognition/checkpoints/full/spoter_seed44/best.pt",
+    "history_path": "/Users/veer/Desktop/Project Live/sign-recognition/checkpoints/full/spoter_seed44/history.json"
+  }
+]

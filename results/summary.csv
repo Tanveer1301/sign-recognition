@@ -1,0 +1,4 @@
+model,top1,top5,macro_f1,params_M,model_size_MB,latency_ms,train_time_min,sec_per_epoch,epochs_run,seed,device
+spoter,0.5969,0.8837,0.5776,5.935,22.64,2.43,1.502,3.005,30,42,mps
+spoter,0.5039,0.8295,0.4695,5.935,22.64,2.43,1.492,2.983,30,43,mps
+spoter,0.5659,0.8411,0.5353,5.935,22.64,2.51,1.424,2.848,30,44,mps
