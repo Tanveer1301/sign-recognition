@@ -1,0 +1,36 @@
+# Data, caches, models, outputs (top-level only so src/data/ and app/results/ stay tracked)
+/data/
+/checkpoints/
+/results/
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.task
+
+# Web frontend build & temp uploads
+webapp/frontend/node_modules/
+webapp/frontend/.next/
+webapp/frontend/out/
+data/saved_uploads/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+.env
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+

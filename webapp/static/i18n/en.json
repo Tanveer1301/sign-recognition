@@ -1,0 +1,122 @@
+{
+  "app": {
+    "title": "Sign Recognition Workbench",
+    "subtitle": "Local WLASL100 / BdSL Research Console",
+    "landmarks_badge": "Landmarks",
+    "local_license_banner": "Academic / Non-Commercial Research Only (WLASL100 C-UDA). Local app — never deploy dataset frames publicly.",
+    "lang_en": "EN",
+    "lang_bn": "বাংলা"
+  },
+  "nav": {
+    "live": "Live Sign Prompt",
+    "overview": "Overview",
+    "dataset": "Dataset",
+    "results": "Results",
+    "try_it": "Upload / Clip Test",
+    "sentence_builder": "Sentence Builder",
+    "animation": "Animation",
+    "game": "Game",
+    "stub_badge": "Stub",
+    "api_docs": "API Docs"
+  },
+  "live": {
+    "title": "Live Sign-to-Prompt Studio",
+    "subtitle": "Sign one word at a time to the camera — detected words build your prompt below.",
+    "start_cam": "Start Camera",
+    "stop_cam": "Stop Camera",
+    "auto_mode": "Auto Word-by-Word Loop",
+    "stop_auto": "Stop Auto Loop",
+    "detect_one": "Detect 1 Word",
+    "capturing": "Signing window...",
+    "detecting": "Detecting word...",
+    "prompt_label": "Detected Word Prompt",
+    "prompt_placeholder": "Detected sign words will appear here one by one...",
+    "add_test_word": "Simulate with Test Clip",
+    "undo": "Backspace",
+    "clear": "Clear",
+    "copy": "Copy Prompt",
+    "copied": "Copied!",
+    "send_llm": "Send to LLM (Stub)",
+    "side_accuracy": "Model Accuracy & Benchmark",
+    "side_telemetry": "Live Word Prediction & Stats",
+    "top5_swap": "Click a Top-5 prediction to replace last word:",
+    "confidence_threshold": "Auto-add threshold",
+    "window_seconds": "Capture window",
+    "no_prediction_yet": "Start the camera and sign a word (or simulate with a test clip) to see live accuracy, Top-5 scores, latency, and hand skeleton stats."
+  },
+  "status": {
+    "done": "Done",
+    "in_progress": "In Progress",
+    "not_started": "Not Started"
+  },
+  "pipeline": {
+    "heading": "End-to-End Sign System Pipeline",
+    "video_data": "1. Video & Landmarks",
+    "word_recognizer": "2. Word Recognizer",
+    "gloss_sequence": "3. Gloss Sequence",
+    "sentence_builder": "4. LLM Sentence Builder",
+    "animation": "5. Response Animation",
+    "game": "6. Practice Game"
+  },
+  "overview": {
+    "title": "System Overview",
+    "description": "Live status computed from local files in data/, checkpoints/, and results/.",
+    "env_heading": "Runtime Environment",
+    "models_heading": "Model Registry Status",
+    "dataset_summary": "Dataset Summary",
+    "classes": "Classes",
+    "clips": "Total Clips",
+    "device": "Compute Device",
+    "landmarks_version": "Landmark Version"
+  },
+  "dataset": {
+    "title": "Dataset Explorer",
+    "search_gloss": "Search gloss...",
+    "all_splits": "All Splits",
+    "gloss_list": "Gloss Vocabulary",
+    "clips_in_gloss": "Clips",
+    "clip_viewer": "Clip Frame & Landmark Viewer",
+    "play": "Play",
+    "pause": "Pause",
+    "show_landmarks": "Landmark Overlay",
+    "hand_rates_clip": "Per-Clip Detection Rates",
+    "split_chart": "Dataset Split & Hand Detection Overview",
+    "report_highlights": "Data Report Summary"
+  },
+  "results": {
+    "title": "Benchmark Results",
+    "comparison_table": "Model Comparison (Test Split)",
+    "show_all_seeds": "Show Individual Seeds",
+    "unavailable_models": "Models Not Completed / Deferred",
+    "version_compare": "Landmark Version Side-by-Side",
+    "per_class_title": "Per-Class Breakdown (Sorted Worst-First by F1)",
+    "plots_title": "Confusion Matrices & Training Curves",
+    "reports_title": "Generated Reports"
+  },
+  "try_it": {
+    "title": "Try Word Recognition",
+    "select_models": "Select Available Models",
+    "tab_clip": "Dataset Test Clip",
+    "tab_upload": "Upload Video",
+    "tab_webcam": "Webcam Capture",
+    "pick_clip": "Choose a test clip",
+    "upload_hint": "MP4 / MOV / WEBM / AVI (max 50 MB). Uniformly sampled to 16 frames.",
+    "save_for_testing": "Save uploaded/recorded clip locally for later testing (default off)",
+    "run_predict": "Run Prediction",
+    "running": "Running inference...",
+    "start_camera": "Start Camera",
+    "record_3s": "Countdown (3s) & Record (3s)",
+    "stop_camera": "Stop Camera",
+    "guide_hint": "Keep head, shoulders, and signing hands inside the guide box.",
+    "predictions_heading": "Side-by-Side Model Predictions",
+    "skeleton_heading": "Sampled 16 Frames & Extracted Skeleton",
+    "warnings_heading": "Honesty & Reliability Warnings",
+    "latency": "Latency",
+    "ground_truth": "Ground Truth"
+  },
+  "stubs": {
+    "not_started": "Stage Not Started (Stub)",
+    "planned_routes": "Planned API Routes",
+    "extension_note": "Plug in by replacing the stub router in webapp/routers/ and page in webapp/frontend/src/app/."
+  }
+}

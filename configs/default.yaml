@@ -1,0 +1,102 @@
+seed: 42
+device: auto  # auto (cuda > mps > cpu), cuda, mps, or cpu
+landmarks_version: v1
+
+dataset:
+  adapter: wlasl_frames
+  kaggle_slug: thtrnphc/wlasl100
+  raw_dir: null  # Optional explicit local path; null downloads/reads from kagglehub
+  min_train_clips_per_class: 5
+  val_ratio_if_missing: 0.15
+  pilot_num_classes: 20
+
+paths:
+  data_dir: data
+  manifest_path: data/manifest.csv
+  vocab_path: data/vocab.json
+  cache_3d_dir: data/cache_3d
+  cache_2d_dir: data/cache_2d
+  landmarks_raw_dir: data/landmarks_raw
+  landmarks_norm_dir: data/landmarks_norm
+  mediapipe_model_dir: data/mediapipe_models
+  checkpoints_dir: checkpoints
+  results_dir: results
+
+data:
+  num_frames: 16          # T frames per clip (configurable up to 32)
+  image_size_3d: 112      # Native resolution for torchvision Kinetics video models
+  image_size_2d: 160      # Resolution for MobileNetV2 + BiGRU
+  horizontal_flip: false  # Keep false: horizontal flip reverses ASL/BdSL handedness
+  crop_scale: [0.7, 1.0]
+  rotation_deg: 10.0
+  color_jitter: [0.2, 0.2, 0.2, 0.05]
+  temporal_jitter: 1
+  num_workers: 2          # <= 4 on macOS spawn; persistent_workers=false, pin_memory=false
+
+landmarks:
+  model_url: https://storage.googleapis.com/mediapipe-models/holistic_landmarker/holistic_landmarker/float16/latest/holistic_landmarker.task
+  model_filename: holistic_landmarker.task
+  min_pose_detection_confidence: 0.5
+  min_pose_landmarks_confidence: 0.5
+  min_hand_landmarks_confidence: 0.5
+  pose_indices: [0, 11, 12, 13, 14, 15, 16]  # nose, L/R shoulder, L/R elbow, L/R wrist
+  pose_visibility_threshold: 0.3
+
+pose_augmentation:
+  rotation_deg: 12.0
+  squeeze_range: [0.88, 1.12]
+  perspective_scale: 0.08
+  joint_rotation_deg: 8.0
+  noise_std: 0.005
+
+training:
+  max_epochs: 30
+  early_stopping_patience: 8
+  label_smoothing: 0.1
+  scheduler: cosine       # cosine or one_cycle
+  warmup_epochs: 2
+  grad_clip_norm: 1.0
+  pilot_epochs: 2
+  pilot_batch_size: 4
+
+models:
+  mobilenetv2_gru:
+    pretrained: true
+    hidden_size: 256
+    num_layers: 2
+    dropout: 0.3
+    freeze_backbone: false
+    batch_size: 8
+    grad_accum_steps: 2   # Effective batch size = 16
+    lr: 0.0003
+    weight_decay: 0.0001
+  video3d:
+    arch: r2plus1d_18     # r2plus1d_18, r3d_18, or s3d
+    pretrained: true
+    dropout: 0.3
+    batch_size: 4
+    grad_accum_steps: 4   # Effective batch size = 16
+    lr: 0.0003
+    weight_decay: 0.0001
+  spoter:
+    num_keypoints: 49
+    coord_dims: 2
+    hidden_dim: 108
+    nhead: 9
+    num_encoder_layers: 6
+    num_decoder_layers: 6
+    dim_feedforward: 2048
+    dropout: 0.1
+    max_frames: 64
+    batch_size: 16
+    grad_accum_steps: 1   # Effective batch size = 16
+    lr: 0.0003
+    weight_decay: 0.0001
+  videomae:
+    enabled: false
+    model_name: MCG-NJU/videomae-base-finetuned-kinetics
+    batch_size: 4
+    grad_accum_steps: 4
+    lr: 0.0001
+    weight_decay: 0.0001
+

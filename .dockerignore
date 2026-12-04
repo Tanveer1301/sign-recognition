@@ -1,0 +1,12 @@
+data/cache_2d/
+data/cache_3d/
+data/landmarks_raw/
+data/landmarks_norm/
+data/saved_uploads/
+checkpoints/pilot/
+webapp/frontend/node_modules/
+webapp/frontend/.next/
+__pycache__/
+*.pyc
+.pytest_cache/
+.git/
